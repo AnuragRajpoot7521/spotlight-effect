@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+body{
+    background-image: url(https://images.pexels.com/photos/158063/bellingrath-gardens-alabama-landscape-scenic-158063.jpeg);
+    background-size: cover;
+}
+
+:root{
+    --x:20px;
+    --y:20px;
+}
+.box{
+    height: 100%;
+    width: 100%;
+    border: 2px solid white;
+    background: radial-gradient( 150px at var(--x) var(--y) ,rgba(255, 255, 255, 0), rgba(0, 0, 0, 0.934));
+
+}
